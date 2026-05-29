@@ -1,0 +1,96 @@
+body{
+    background-color: rgb(255, 0, 0);
+    }
+
+
+h1{
+    color: rgb(255, 255, 255);
+    border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    font-size: 90px;
+    background-color: rgb(0, 0, 0);
+    }
+
+h2{
+    color: rgb(255, 255, 255);
+     border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    font-size: 90px;
+    background-color: rgb(0, 0, 0);
+
+    }
+
+    h3{
+        color: rgb(255, 255, 255);
+     border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+     background-color: rgb(0, 0, 0);
+     font-size: 90px;
+     margin-right: 1060px;
+
+    }
+
+    h5{
+         color: rgb(255, 255, 255);
+     border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+     background-color: rgb(0, 0, 0);
+     font-size: 50px;
+     margin-right: 400px
+
+     }
+
+     a{
+         background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 41px;
+
+         }
+
+    
+         #information{
+             background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 41px;
+          border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    margin-left: 960px;
+   
+         
+}
+
+#public{
+     background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 50px;
+          border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 21px;
+    }
+
+    #listen{
+         background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 41px;
+          border: solid 15px ;
+    border-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    margin-right: 960px;
+    }
+
+    #songs{
+        background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 61px;
+}
+
+#project{
+     background-color: rgb(0, 0, 0);
+         color: rgb(255, 255, 255);
+         font-size: 61px;
+}
